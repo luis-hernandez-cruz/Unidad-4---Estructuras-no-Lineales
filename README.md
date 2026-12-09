@@ -1,1 +1,6 @@
-# Unidad-4---Estructuras-no-Lineales
+# Unidad 4 - Estructuras no Lineales
+## Datos del alumno
+Nombre: Luis Damián Hernández Cruz \
+Número de control: 25410677 \
+Carrera: Ingeniería en Sistemas Computacionales \
+Materia: Estructura de Datos
